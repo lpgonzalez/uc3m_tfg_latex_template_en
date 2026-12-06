@@ -5,7 +5,7 @@ All notable changes to this template are documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/)
 and this template adheres to [Semantic Versioning](https://semver.org/).
 
-## [Unreleased]
+## [2.0.2] - 2026-12-06
 
 ### Fixed
 - A bare `latexmk` no longer exits with an error: `.latexmkrc` sets
@@ -15,6 +15,17 @@ and this template adheres to [Semantic Versioning](https://semver.org/).
 - The AI-use declaration linked the personal data guide to a Google document
   that cannot be opened without permission. It now links the guide published
   by UC3M.
+- When building locally with `latexmk`, the Acronyms and Glossary chapters
+  came out empty, with no error: `.latexmkrc` did not run `makeglossaries`.
+  Now it does (Overleaf already did). The README adds it to the build
+  without latexmk too.
+
+### Known differences with the PDF built on Overleaf
+- The boxes in the AI-use declaration (empty, checked and filled) can now be
+  extracted from the PDF as text. This is an accessibility improvement, not a
+  regression.
+- One bibliography URL loses its trailing full stop, probably because of a
+  different biblatex or biber version.
 
 ## [2.0.1] - 2026-05-25
 
