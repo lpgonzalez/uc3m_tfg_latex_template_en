@@ -5,6 +5,17 @@ All notable changes to this template are documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/)
 and this template adheres to [Semantic Versioning](https://semver.org/).
 
+## [Unreleased]
+
+### Fixed
+- A bare `latexmk` no longer exits with an error: `.latexmkrc` sets
+  `tfg_main.tex` as the main document (`@default_files`). It used to build
+  `tfg_template_info.tex` and `tfg_vars.tex` too, which are not standalone
+  documents.
+- The AI-use declaration linked the personal data guide to a Google document
+  that cannot be opened without permission. It now links the guide published
+  by UC3M.
+
 ## [2.0.1] - 2026-05-25
 
 ### Added
